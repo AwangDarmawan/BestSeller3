@@ -82,6 +82,7 @@ const CoverSection = ({onOpen}) => {
     TOP INFORMATION
 ======================================== */}
 <div
+
   className="
     absolute
     left-1/2
@@ -131,15 +132,21 @@ const CoverSection = ({onOpen}) => {
       lg:text-xs
     "
   >
-    <h3>
+    <h3 data-aos="fade-left"
+data-aos-duration="1800"
+data-aos-easing="ease-out-quart">
       23 Desember 2026
     </h3>
 
-    <h3>
+    <h3 data-aos="zoom-in"
+data-aos-duration="2000"
+data-aos-easing="ease-out-back">
       Wedding Invitation
     </h3>
 
-    <h3 className="flex items-center gap-1">
+    <h3 data-aos="fade-right"
+data-aos-duration="1800"
+data-aos-easing=" ease-out-quart" className="flex items-center gap-1">
       <MapPin
         size={10}
         strokeWidth={3}
@@ -158,9 +165,12 @@ const CoverSection = ({onOpen}) => {
 
   {/* The Wedding Of */}
   <h2
+  data-aos="fade-up"
+  data-aos-duration="3000"
+data-aos-easing="ease-out-quart"
     className="
       mt-2
-      font-sans
+      font-reem
       text-[24px]
       font-normal
       leading-none
@@ -253,6 +263,9 @@ const CoverSection = ({onOpen}) => {
 >
         {/* Couple Names */}
         <h1
+          data-aos="zoom-in"
+  data-aos-duration="3000"
+data-aos-easing="ease-out-quart"
           className="
             font-motterdam
             text-[40px]
@@ -320,7 +333,9 @@ const CoverSection = ({onOpen}) => {
             Dear
           </span>
 
-          <span>
+          <span   data-aos="fade-left"
+data-aos-duration="3500"
+data-aos-easing="ease-out-quart">
             {nama}
           </span>
         </div>

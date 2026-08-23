@@ -190,6 +190,9 @@ const EventCard = ({
           ================================================== */}
 
           <h2
+           data-aos="fade-right"
+data-aos-duration="1800"
+data-aos-easing=" ease-out-quart"
             className="
               font-motterdam
 

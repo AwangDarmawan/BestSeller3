@@ -180,6 +180,10 @@ const BrideProfile = ({ data }) => {
           ================================================== */}
 
           <h2
+          
+          data-aos="fade-right"
+data-aos-duration="1800"
+data-aos-easing=" ease-out-quart"
             className="
               w-full
 
@@ -216,6 +220,8 @@ const BrideProfile = ({ data }) => {
           ================================================== */}
 
           <div
+            data-aos="fade-up"
+  data-aos-easing="ease-out-quart"
             className="
               mt-4
 

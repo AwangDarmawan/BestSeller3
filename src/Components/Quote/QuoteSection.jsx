@@ -192,6 +192,9 @@ const QuoteSection = () => {
               QUOTE
           ================================================== */}
 <blockquote
+data-aos="zoom-in"
+data-aos-duration="1000"
+data-aos-easing="ease-out-back"
   className="
     mx-auto
     max-w-[90%]

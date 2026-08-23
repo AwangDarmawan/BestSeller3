@@ -165,6 +165,9 @@ const HeroSection = () => {
           "
         >
           <h1
+           data-aos="zoom-in"
+  data-aos-duration="1000"
+data-aos-easing="ease-out-quart"
             className="
               font-motterdam
               text-[38px]
@@ -221,6 +224,9 @@ const HeroSection = () => {
               TANGGAL
           ================================================== */}
           <p
+           data-aos="zoom-in"
+  data-aos-duration="2000"
+data-aos-easing="ease-out-quart"
             className="
               mt-4
               font-sans

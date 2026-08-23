@@ -56,6 +56,9 @@ const StorySection = () => {
         ==================================================== */}
 
         <header
+        data-aos="fade-up"
+  data-aos-duration="1800"
+  data-aos-easing="ease-out-quart"
           className="
             relative
             flex
@@ -70,6 +73,9 @@ const StorySection = () => {
           ================================================== */}
 
           <h2
+            data-aos="fade-up"
+  data-aos-duration="2000"
+  data-aos-easing="ease-out-quart"
             className="
                font-reem
               text-[50px]
@@ -100,6 +106,9 @@ const StorySection = () => {
           ================================================== */}
 
           <div
+          data-aos="fade-down"
+  data-aos-duration="1800"
+  data-aos-easing="ease-out-quart"
             className="
               mt-5
               flex
@@ -163,6 +172,9 @@ const StorySection = () => {
 
           {DataStory.map((story) => (
             <article
+             data-aos="fade-up"
+  data-aos-duration="1800"
+  data-aos-easing="ease-out-quart"
               key={story.id}
               className="
                 relative

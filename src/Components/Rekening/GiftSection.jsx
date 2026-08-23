@@ -280,6 +280,9 @@ const GiftSection = () => {
             >
 
               <button
+               data-aos="fade-up"
+  data-aos-duration="1800"
+  data-aos-easing="ease-out-quart"
                 type="button"
 
                 onClick={() =>

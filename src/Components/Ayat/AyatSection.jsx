@@ -1,5 +1,6 @@
 import CountDown from "./CountDown";
 import { ayatData } from "./DataAyat";
+import { TypeAnimation } from "react-type-animation";
 
 const AyatSection = () => {
   return (
@@ -136,7 +137,7 @@ const AyatSection = () => {
     TERJEMAHAN
 ================================================== */}
 
-<p
+{/* <p
   className="
     mx-auto
     mt-6
@@ -179,7 +180,56 @@ const AyatSection = () => {
   "
 >
   {ayatData.translation}
-</p>
+</p> */}
+<TypeAnimation
+  sequence={[
+    ayatData.translation,
+  ]}
+  wrapper="p"
+  speed={30}
+  cursor={false}
+  repeat={0}
+  className="
+    mx-auto
+    mt-6
+
+    max-w-[700px]
+
+    text-center
+
+    font-reem
+
+    text-[12px]
+    font-medium
+    leading-[1.8]
+
+    tracking-wide
+
+    text-gray-700
+
+    xs:mt-5
+    xs:max-w-[330px]
+    xs:text-[10px]
+    xs:leading-[1.7]
+
+    xe:max-w-[360px]
+    xe:text-[11px]
+
+    sm:mt-6
+    sm:max-w-[520px]
+    sm:text-[13px]
+    sm:leading-[1.9]
+
+    md:max-w-[620px]
+    md:text-[15px]
+
+    lg:max-w-[700px]
+    lg:text-[17px]
+
+    xl:max-w-[760px]
+    xl:text-[18px]
+  "
+/>
 
 
           {/* ==================================================
@@ -216,7 +266,7 @@ const AyatSection = () => {
               COUNTDOWN ACARA
           ================================================== */}
 
-          <CountDown
+          <CountDown  
             targetDate={ayatData.eventDate}
           />
         </div>
